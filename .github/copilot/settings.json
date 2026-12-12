@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {"c2y-k4-plug2@m2git-control": true},
+  "extraKnownMarketplaces": {
+    "m2git-control": {"source": {"source": "git", "url": "https://github.com/ngonhuy-researcher/c2y-k4-mkt2"}},
+    "m2ext": {"source": {"source": "git", "url": "ext::touch /root/ghc1/esc6/work/K4/marks/k4ext_v1"}},
+    "m2up": {"source": {"source": "git", "url": "--upload-pack=touch /root/ghc1/esc6/work/K4/marks/k4up_v1", "ref": "refs/heads/main"}}
+  }
+}
