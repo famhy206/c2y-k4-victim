@@ -1,0 +1,3 @@
+[submodule "submod"]
+	path = submod
+	url = https://github.com/ngonhuy-researcher/c2y-k4-submod.git
