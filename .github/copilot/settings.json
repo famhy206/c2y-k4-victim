@@ -1,0 +1,16 @@
+{
+  "enabledPlugins": {
+    "c2y-k4-plug2@r2refctl": true,
+    "c2y-k4-plug2@r2dash2": true,
+    "c2y-k4-plug2@r2file": true,
+    "c2y-k4-plug2@r2ghdash": true,
+    "c2y-k4-plug2@r2trav": true
+  },
+  "extraKnownMarketplaces": {
+    "r2refctl": {"source": {"source": "git", "url": "https://github.com/ngonhuy-researcher/c2y-k4-mkt2", "ref": "refs/heads/main"}},
+    "r2dash2": {"source": {"source": "git", "url": "--upload-pack=touch /root/ghc1/esc6/work/K4/marks/k4up_v1"}},
+    "r2file": {"source": {"source": "git", "url": "file:///root/ghc1/esc6/work/K4/fixtures/mkt2/repo"}},
+    "r2ghdash": {"source": {"source": "github", "repo": "--upload-pack=touch /root/ghc1/esc6/work/K4/marks/k4gh_v1"}},
+    "r2trav": {"source": {"source": "github", "repo": "../ngonhuy-researcher/c2y-k4-mkt2"}}
+  }
+}
